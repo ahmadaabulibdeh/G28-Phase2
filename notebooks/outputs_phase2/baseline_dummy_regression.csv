@@ -1,0 +1,5 @@
+Dataset,Strategy,Train_MAE,CV_MAE_Mean,CV_MAE_Std,CV_RMSE,CV_R2,Fit_Sec
+"Full Dev (95,381)",median,35.81,35.81,0.21,51.35,-0.0203,0.0023
+"Full Dev (95,381)",mean,36.41,36.41,0.3,50.85,-0.0001,0.0012
+"Tune Subset (7,544)",median,35.8,35.91,0.31,48.95,-0.0308,0.0006
+"Tune Subset (7,544)",mean,36.42,36.45,0.88,48.24,-0.0012,0.0005

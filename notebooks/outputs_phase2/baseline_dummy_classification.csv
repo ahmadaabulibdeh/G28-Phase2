@@ -1,0 +1,7 @@
+Dataset,Strategy,Train_F1,CV_F1_Mean,CV_F1_Std,CV_Acc,CV_BalAcc,CV_ROC_AUC,Fit_Sec
+"Full Dev (95,381)",most_frequent,0.3865,0.3865,0.0025,0.6301,0.5,0.5,0.0061
+"Full Dev (95,381)",prior,0.3865,0.3865,0.0025,0.6301,0.5,0.5,0.0062
+"Full Dev (95,381)",stratified,0.4995,0.5046,0.0013,0.5378,0.5047,0.5047,0.0066
+"Tune Subset (7,544)",most_frequent,0.3878,0.388,0.0086,0.6342,0.5,0.5,0.0007
+"Tune Subset (7,544)",prior,0.3878,0.388,0.0086,0.6342,0.5,0.5,0.0007
+"Tune Subset (7,544)",stratified,0.487,0.4807,0.012,0.5254,0.4816,0.4816,0.0007

@@ -1,0 +1,11 @@
+Model,Config,CV_F1
+LogisticRegression,1_Original_NoLog,0.7243
+LogisticRegression,2_Original_Log1p,0.7481
+LogisticRegression,3_Engineer_Log1p,0.7488
+LogisticRegression,4_Reduced_Log1p,0.7413
+LogisticRegression,5_No_Deposit,0.7436
+DecisionTree (depth=8),1_Original_NoLog,0.7604
+DecisionTree (depth=8),2_Original_Log1p,0.7601
+DecisionTree (depth=8),3_Engineer_Log1p,0.7612
+DecisionTree (depth=8),4_Reduced_Log1p,0.7668
+DecisionTree (depth=8),5_No_Deposit,0.723

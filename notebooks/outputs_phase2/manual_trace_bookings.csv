@@ -1,0 +1,4 @@
+Case,record_id,hotel,y_true,KNN_P1,LR_z,LR_P1,DT_P1
+Case 1 (Correct: Not Canceled),H2_53669,City Hotel,0,0.451,-1.0563,0.258,0.2412
+Case 2 (Correct: Canceled),H2_29426,City Hotel,1,1.0,4.0018,0.982,1.0
+Case 3 (Misclassification),H2_07026,City Hotel,1,0.288,-2.3125,0.0901,0.1053

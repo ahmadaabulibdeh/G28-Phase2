@@ -1,0 +1,10 @@
+Model,Scaler,CV_F1,Train_F1
+KNN (k=15),Unscaled,0.5224,0.7113
+KNN (k=15),StandardScaler,0.6702,0.7866
+KNN (k=15),MinMaxScaler,0.6477,0.7589
+LogisticRegression,Unscaled,0.7421,0.7615
+LogisticRegression,StandardScaler,0.7488,0.7618
+LogisticRegression,MinMaxScaler,0.7406,0.7563
+DecisionTree (depth=8),Unscaled,0.7613,0.8276
+DecisionTree (depth=8),StandardScaler,0.7612,0.8276
+DecisionTree (depth=8),MinMaxScaler,0.7614,0.8276

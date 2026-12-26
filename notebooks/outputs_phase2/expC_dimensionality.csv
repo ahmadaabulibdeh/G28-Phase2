@@ -1,0 +1,7 @@
+Feature_Set,min_freq,Num_Features,Full_Dev_MB
+original,0.01,72,52.39
+original,None,151,109.88
+engineered,0.01,75,54.58
+engineered,None,154,112.07
+reduced,0.01,70,50.94
+reduced,None,149,108.43
